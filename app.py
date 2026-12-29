@@ -365,8 +365,13 @@ body::after {
     box-shadow: var(--glow-teal) !important;
 }
 
+[data-testid="stFileUploaderDropzone"] {
+    gap: 16px !important;
+    padding: 20px 24px !important;
+}
+
 [data-testid="stFileUploaderDropzone"] label,
-[data-testid="stFileUploaderDropzone"] span {
+[data-testid="stFileUploaderDropzone"] span:not([data-testid="stIconMaterial"]) {
     font-family: var(--font-display) !important;
     color: var(--text-secondary) !important;
     font-size: 17px !important;
@@ -382,7 +387,39 @@ body::after {
     font-size: 14px !important;
     letter-spacing: 0.06em !important;
     text-transform: uppercase !important;
+    padding: 10px 18px !important;
+    width: auto !important;
+    min-width: fit-content !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    white-space: nowrap !important;
     transition: all 0.2s !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button span:not([data-testid="stIconMaterial"]) {
+    font-family: var(--font-mono) !important;
+    font-size: 14px !important;
+    color: var(--accent-teal) !important;
+    line-height: 1.2 !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button > div,
+[data-testid="stFileUploaderDropzone"] button > span:not([data-testid="stIconMaterial"]) {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+[data-testid="stFileUploaderDropzone"] [data-testid="stIconMaterial"] {
+    font-family: "Material Symbols Rounded" !important;
+    font-size: 18px !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    line-height: 1 !important;
+    flex-shrink: 0 !important;
+    color: var(--accent-teal) !important;
 }
 
 /* ──────────────────────────────────────
